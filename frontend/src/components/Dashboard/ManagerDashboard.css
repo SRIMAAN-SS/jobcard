@@ -1,0 +1,88 @@
+.manager-dashboard {
+  max-width: 1800px;
+  margin: 0 auto;
+}
+
+.kanban-board {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 20px;
+}
+
+.kanban-column {
+  min-width: 300px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - 200px);
+}
+
+.kanban-column-header {
+  background-color: #1e3a8a;
+  color: white;
+  padding: 15px;
+  border-radius: 8px 8px 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.kanban-column-header h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.card-count {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.kanban-column-content {
+  padding: 10px;
+  overflow-y: auto;
+  flex: 1;
+  min-height: 200px;
+}
+
+.kanban-column-content.dragging-over {
+  background-color: #e0e7ff;
+}
+
+.kanban-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.kanban-card:hover {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.kanban-card.dragging {
+  opacity: 0.5;
+}
+
+.kanban-card-header {
+  margin-bottom: 8px;
+  color: #1e3a8a;
+}
+
+.kanban-card-body {
+  font-size: 13px;
+  color: #4b5563;
+}
+
+.kanban-card-body p {
+  margin: 4px 0;
+}
+

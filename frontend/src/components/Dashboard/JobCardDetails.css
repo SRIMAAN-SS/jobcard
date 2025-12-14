@@ -1,0 +1,137 @@
+.job-card-details {
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.details-section {
+  margin-bottom: 25px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.details-section:last-of-type {
+  border-bottom: none;
+}
+
+.details-section h3 {
+  color: #1e3a8a;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.details-grid > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.details-grid label {
+  font-weight: 600;
+  color: #4b5563;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.details-grid span {
+  color: #1f2937;
+  font-size: 14px;
+}
+
+.issue-text {
+  background: #f9fafb;
+  padding: 15px;
+  border-radius: 6px;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+.critical-issues {
+  background: #fef2f2;
+  padding: 15px;
+  border-radius: 6px;
+  border: 1px solid #fecaca;
+}
+
+.critical-issue-item {
+  background: white;
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.critical-issue-item p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.completion-summary {
+  background: #f0fdf4;
+  padding: 15px;
+  border-radius: 6px;
+  border: 1px solid #bbf7d0;
+}
+
+.completion-summary > div {
+  margin-bottom: 15px;
+}
+
+.completion-summary label {
+  font-weight: 600;
+  color: #065f46;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.completion-summary p {
+  color: #1f2937;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.details-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.details-table th,
+.details-table td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.details-table th {
+  background-color: #1e3a8a;
+  color: white;
+  font-weight: 600;
+}
+
+.details-table tr:hover {
+  background-color: #f9fafb;
+}
+
+.total-section {
+  background: #eff6ff;
+  padding: 20px;
+  border-radius: 6px;
+  border: 2px solid #3b82f6;
+}
+
+.total-section h3 {
+  color: #1e40af;
+  font-size: 20px;
+  margin: 0;
+}
+
+.bill-generated {
+  color: #059669;
+  font-weight: 600;
+  margin-top: 10px;
+}
+

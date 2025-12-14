@@ -1,0 +1,12 @@
+.technician-dashboard {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
